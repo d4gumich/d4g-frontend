@@ -19,7 +19,7 @@
   // $: console.log("currentPage", currentPage)
 
   onMount(() => {
-    
+
     if (typeof window !== 'undefined') {
       screenWidth = window.screen.width
     }
@@ -38,10 +38,10 @@
         if (!isHambugerChecked && !enableNavBarBackground) {
           navBarTransparency = 0
         }
-        
+
       }
     });
-    
+
   })
 
   const fadeOutNavBar = () => {
@@ -82,7 +82,7 @@
     }
     else {
       hamburgerColor = `background-color: var(--text-color-main);`
-      
+
       if (navBarTransparency > 0 || isHambugerChecked) {
         navBarBorder = `border-bottom: var(--text-color-main) 0.1rem solid;`
       }
@@ -90,7 +90,7 @@
         navBarBorder = `border-bottom: none;`
       }
     }
-    
+
   }
 
 </script>
@@ -110,7 +110,8 @@
       <a href={`${base}/archive`}>Archive</a>
       <a href={`${base}/team`}>Team</a>
       <a href={`${base}/faq`}>FAQ</a>
-      <a href={`${base}/joinus`}>Join Us</a>
+      <a href={`${base}/joinus`}>Projects</a>
+      <a href={`${base}/careers`}>Careers</a>
       <div class="dot"></div>
       </nav>
       {/if}
@@ -132,7 +133,8 @@
           <a class="link1" href={`${base}/archive`} on:click={handleHambugerItemClick}>Archive</a>
           <a class="link1" href={`${base}/team`} on:click={handleHambugerItemClick}>Team</a>
           <a class="link1" href={`${base}/faq`} on:click={handleHambugerItemClick}>FAQ</a>
-          <a class="link1" href={`${base}/joinus`} on:click={handleHambugerItemClick}>Join Us</a>
+          <a class="link1" href={`${base}/joinus`} on:click={handleHambugerItemClick}>Projects</a>
+          <a class="link1" href={`${base}/careers`} on:click={handleHambugerItemClick}>Careers</a>
         </nav>
       </nav>
     </section>
