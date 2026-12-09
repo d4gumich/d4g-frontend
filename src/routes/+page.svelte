@@ -10,7 +10,7 @@
   import Navbar from "$lib/components/navbar.svelte"
   import nethope from '$lib/assets/nethope_hero_image.png'
   import reliefweb from '$lib/assets/reliefweb_logo.jpg'
-  
+
   let isMobile = false;
   let screenWidth;
 
@@ -86,7 +86,7 @@
     <div class="button-container">
       <Button
         text="See All Projects"
-        link={`${base}/projects`}
+        link={`${base}/joinus`}
         styleAdjustment={`margin:0 5% 0 0;`}
       />
       <Button

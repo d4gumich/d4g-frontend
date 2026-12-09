@@ -116,11 +116,12 @@
       <a href={`${base}/about`}>About</a>
       <a href={`${base}/news`}>News</a>
       <a href={`${base}/products`}>Products</a>
+      <a href={`${base}/joinus`}>Projects</a>
       <a href={`${base}/archive`}>Archive</a>
       <a href={`${base}/team`}>Team</a>
       <a href={`${base}/faq`}>FAQ</a>
       <a href={`${base}/privacy`}>Privacy</a>
-      <a href={`${base}/joinus`}>Join Us</a>
+      <a href={`${base}/careers`}>Careers</a>
     </div>
 
     <!-- Column 2 -->

@@ -1,121 +1,301 @@
 <script>
-    // Import the components from the components folder
-    // import Card from '$lib/components/card.svelte';
-    import NewsCard from '$lib/components/news_card.svelte';
-    import SectionTitle from "../../lib/components/section_title.svelte";
-    import Poster from '$lib/assets/UMSI Exposition - Sidra & Prithvi 17-Apr-23.jpg'
-    import nethope from '$lib/assets/nethope_hero_image.png'
-    import reliefweb from '$lib/assets/reliefweb_logo.jpg'
-    import Navbar from '$lib/components/navbar.svelte';
-  
-    const currentPage = 'joinus';
-  
+  import Navbar from "$lib/components/navbar.svelte";
+
+  const currentPage = "projects";
 </script>
 
 <svelte:head>
-  <title>Join Us</title>
+  <title>Projects | Data4Good</title>
+  <meta
+    name="description"
+    content="Explore current, upcoming, and future Data4Good projects."
+  />
 </svelte:head>
-  
-<style>
-    .section {
-        margin-bottom: 100px;
-    }
-    .section-title {
-        margin: 0 0 0 11rem;
-        align-self: flex-start;
-        color: var(--text-color-main);
-        font-family: "Work Sans";
-        font-size: 30px;
-        font-style: normal;
-        font-weight: 500;
-        line-height: normal;
-        padding-top: 1.5%;
-        text-decoration: underline;
-        text-decoration-color: rgba(227, 184, 120, 1);
-        text-decoration-thickness: 4px;
-        text-underline-offset: 15px;
-    }
-
-    .section-content {
-        flex: 1;
-        color: var(--text-color-main);
-        font-family: Open Sans;
-        font-size: 20px;
-        font-style: normal;
-        line-height: 30px;
-        padding: 0.5rem 3rem 0 3rem;
-        display: flex;
-        justify-content: center; /* Centers horizontally */
-        align-items: center;
-        flex-direction: column;
-    }
-
-    .section-text {
-        width: 80%;
-    }
-
-    @media (max-device-width: 912px) and (min-resolution: 2dppx) {
-        .section-title {
-            width: 80px;
-            font-size: 3rem;
-            padding: 0;
-            margin: 0 0 0 3rem;
-        }
-
-        .section-content {
-            padding: 0 3rem;
-            margin: 2rem 0;
-            line-height: normal;
-            font-size: 1rem !important;
-            }
-
-        .section-content p {
-            font-size: 1rem !important;
-            }
-
-        .section {
-            display: flex;
-            flex-direction: column;
-        }
-    }
-
-</style>
 
 <Navbar {currentPage} />
-<div class="a">
-    <SectionTitle title="Join the Team" />
-    <div class="section-content">
-        <p class="section-text">We are always looking for students and professionals interested in making a difference in the non-profit space to join us. Fill out this short <a id="email-link" href="https://forms.gle/yXUSmMMMhYiSkmULA" target="_blank">form</a> or reach out to us at: <a id="email-link" href="mailto:d4gcenter@gmail.com">d4gcenter@gmail.com</a></p>
-        <p class="section-text">Want to get involved in one of our projects? Here's what we are currently working on: </p>
+
+<main class="projects-page">
+  <header class="intro-card">
+    <p class="eyebrow">Data4Good projects</p>
+    <h1>What We’re Working On</h1>
+    <p>
+      Data4Good builds free data and AI tools for nonprofits. Our projects are
+      at different stages: some are in active development or testing, some are
+      ready for a new team, and others are planned for a future semester. New
+      volunteers begin with an orientation and are matched to a project.
+    </p>
+  </header>
+
+  <section class="project-group" aria-labelledby="active-heading">
+    <h2 id="active-heading">Active and testing</h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Lighthouse</h3>
+          <span class="status">Active</span>
+        </div>
+        <p>
+          A job search and skill-matching platform that helps displaced
+          nonprofit professionals identify opportunities aligned with their
+          experience and aspirations.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Chetah 3.0</h3>
+          <span class="status">Active</span>
+        </div>
+        <p>
+          Expands Chetah’s search resources by adding knowledge capsules and
+          broadening its dataset of nonprofit reports.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Socrates</h3>
+          <span class="status">Testing</span>
+        </div>
+        <p>
+          Developed with 1o1.org, Socrates uses structured dialogue to help
+          people examine assumptions, think through decisions, and develop
+          stronger questions. It supports the user’s reasoning rather than
+          supplying answers.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Octo</h3>
+          <span class="status">Active</span>
+        </div>
+        <p>
+          Monitors trusted humanitarian sources for new reports, checks for
+          duplicates, and provides fresh material for Chetah’s search system.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Data4Good Website</h3>
+          <span class="status">Active</span>
+        </div>
+        <p>
+          Maintains and improves the organization’s website so its work and
+          information remain current and are clearly presented.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Hangul</h3>
+          <span class="status">Active</span>
+        </div>
+        <p>
+          Processes PDF reports and organizes their text into a consistent
+          format that can be used in Chetah’s database.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>North Star</h3>
+          <span class="status">Active</span>
+        </div>
+        <p>
+          Develops ways to connect grantmakers with nonprofits seeking
+          well-aligned funding, including grant discovery, proposal support, and
+          shared feedback.
+        </p>
+      </article>
     </div>
-    <div class="section">
-    <div class="section-title">Knowledge Capsules</div>
-    <div class="section-content">
-      <p class="section-text">Provide shared datasets and database management for the D4G family of products.</p>
+  </section>
+
+  <section class="project-group" aria-labelledby="ready-heading">
+    <h2 id="ready-heading">Ready for a new team</h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Windward</h3>
+          <span class="status">Ready for a new team</span>
+        </div>
+        <p>
+          Combines air-quality, wildfire, and weather data to forecast next-day
+          air conditions and provide clear, timely warnings.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Personas 2.0</h3>
+          <span class="status">Ready for a new team</span>
+        </div>
+        <p>
+          Refreshes the Personas chatbots using custom chatbot platforms,
+          compares the results, documents the process, and prepares updated
+          versions for release.
+        </p>
+      </article>
     </div>
-    <div class="section-title">Lighthouse</div>
-    <div class="section-content">
-      <p class="section-text">A job search, skill-matching and aspiration-alignment platform for displaced nonprofit professionals.</p>
+  </section>
+
+  <section class="project-group" aria-labelledby="future-heading">
+    <h2 id="future-heading">Future projects</h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Heller Report Chatbot</h3>
+          <span class="status">Future semester</span>
+        </div>
+        <p>
+          Organizes a decade of interviews with IT leaders and creates a
+          chatbot that can answer questions about recurring themes, with answers
+          connected to relevant reports.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-heading">
+          <h3>Credibility Index</h3>
+          <span class="status">Future semester</span>
+        </div>
+        <p>
+          Explores a tool for assessing the credibility of web pages and
+          documents, explaining its assessments, and supporting more reliable
+          search, summarization, and data collection.
+        </p>
+      </article>
     </div>
-     <div class="section-title">Socrates</div>
-    <div class="section-content">
-      <p class="section-text">A chatbot that generates superior dialogue and investigation methods to develop better questions and critical thinking.</p>
-    </div>
-     <div class="section-title">Owl 2.0 & Documentation</div>
-    <div class="section-content">
-      <p class="section-text">Add knowledge capsules for shared datasets, and document chatbot creation for nonprofits use and reference.</p>
-    </div>
-     <div class="section-title">Chetah 3.0</div>
-    <div class="section-content">
-      <p class="section-text">Add knowledge capsules and significantly expand the Chetah search dataset.</p>
-    </div>
-    <div class="section-title">API 2.0</div>
-    <div class="section-content">
-      <p class="section-text">Add knowledge capsules to the D4G SPI for reading and updating our shared datasets.</p>
-    </div>
-    <div class="section-title">Victor</div>
-    <div class="section-content">
-      <p class="section-text">Add voice to the Personas family of chatbots to allow verbal AI dialog.</p>
-    </div>
-  </div>
-</div>
+  </section>
+</main>
+
+<style>
+  .projects-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    padding: 2rem 1.5rem 5rem;
+    color: var(--text-color-main);
+    box-sizing: border-box;
+  }
+
+  .intro-card,
+  .project-group {
+    width: min(100%, 1100px);
+  }
+
+  .intro-card {
+    padding: 2.25rem 2.5rem;
+    border: 1px solid rgba(35, 35, 35, 0.22);
+    border-radius: 1rem;
+    background: var(--background-color-light);
+    box-sizing: border-box;
+  }
+
+  .eyebrow {
+    margin: 0 0 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  h1,
+  h2,
+  h3 {
+    width: fit-content;
+    margin: 0;
+    color: var(--text-color-main);
+    font-family: "Work Sans", sans-serif;
+    font-weight: 500;
+    text-decoration: underline rgba(227, 184, 120, 1) 3px;
+    text-underline-offset: 0.35em;
+  }
+
+  h1 {
+    margin-bottom: 1.25rem;
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  h2 {
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  }
+
+  h3 {
+    font-size: 1.4rem;
+  }
+
+  p {
+    color: var(--text-color-main);
+    font-family: "Open Sans", sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .intro-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 1rem;
+  }
+
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+    padding: 1.5rem;
+    border: 1px solid rgba(35, 35, 35, 0.22);
+    border-radius: 1rem;
+    background: var(--background-color-light);
+    box-sizing: border-box;
+  }
+
+  .project-card-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .project-card p {
+    margin: 0;
+  }
+
+  .status {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    padding: 0.3rem 0.75rem;
+    background: var(--button-color);
+    color: var(--text-color-main);
+    font-family: "Open Sans", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+
+  @media (max-width: 640px) {
+    .projects-page {
+      gap: 1.5rem;
+      padding: 1rem 1rem 3rem;
+    }
+
+    .intro-card,
+    .project-card {
+      padding: 1.25rem;
+    }
+
+    .project-card-heading {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+</style>
