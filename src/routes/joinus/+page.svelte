@@ -55,7 +55,7 @@
       <article class="project-card">
         <div class="project-card-heading">
           <h3>Socrates</h3>
-          <span class="status">Testing</span>
+          <span class="status">Active</span>
         </div>
         <p>
           Developed with 1o1.org, Socrates uses structured dialogue to help
@@ -101,7 +101,7 @@
       <article class="project-card">
         <div class="project-card-heading">
           <h3>North Star</h3>
-          <span class="status">Active</span>
+          <span class="status">Testing</span>
         </div>
         <p>
           Develops ways to connect grantmakers with nonprofits seeking

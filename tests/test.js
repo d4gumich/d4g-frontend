@@ -22,8 +22,24 @@ test.describe("Data4Good pages", () => {
     ).toBeVisible();
 
     await expect(
-      page.getByRole("link", { name: "form", exact: true }),
-    ).toHaveAttribute("href", "https://forms.gle/yXUSmMMMhYiSkmULA");
+      page.getByText("around 6-8 hours per week during the school year"),
+    ).toBeVisible();
+
+    const applicationLinks = page.getByRole("link", {
+      name: "application form",
+    });
+    await expect(applicationLinks).toHaveCount(2);
+    for (const link of await applicationLinks.all()) {
+      await expect(link).toHaveAttribute(
+        "href",
+        "https://forms.gle/yXUSmMMMhYiSkmULA",
+      );
+    }
+    await expect(
+      page
+        .locator(".next-step")
+        .getByRole("link", { name: "application form" }),
+    ).toBeVisible();
     await expect(
       page.getByRole("link", { name: "d4gcenter@gmail.com" }),
     ).toHaveAttribute("href", "mailto:d4gcenter@gmail.com");
@@ -143,11 +159,11 @@ test.describe("Data4Good pages", () => {
     await expect(groups.nth(0).locator(".status")).toHaveText([
       "Active",
       "Active",
+      "Active",
+      "Active",
+      "Active",
+      "Active",
       "Testing",
-      "Active",
-      "Active",
-      "Active",
-      "Active",
     ]);
 
     await expect(
